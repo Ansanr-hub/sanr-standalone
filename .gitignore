@@ -1,0 +1,26 @@
+# 构建产物
+build/
+out/
+.gradle/
+logs/
+*.class
+*.jar
+
+# 依赖缓存
+.deps/
+
+# 反编译/临时文件
+*.log
+_*.txt
+_*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 大体积二进制资源（GitHub 单文件 100MB 限制；请从发布包或模型源单独获取）
+*.gguf
+*.onnx
+*_data
+src/main/resources/*.bin
